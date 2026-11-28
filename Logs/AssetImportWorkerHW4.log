@@ -1,0 +1,613 @@
+Unity Editor version:    6000.6.7f1 (b22767f04f04)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 27.2.1 (Build 26B131)
+Darwin version:          27.2.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        65536 MB
+Date:                    2026-11-25T16:30:53Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nnanna.kama" at "2026-11-25T16:30:53.20075Z"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              da8c4427a6ab4f9e8b47a6deacf0bdd9
+  Correlation Id:          eb7d2b5cfb824ad8c318e35f15ddc327
+  External correlation Id: 3682273251392270003
+  Machine Id:              sISC2V/uNsazxlYTcqiH12UKMVs=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-nnanna.kama" (connect: 0.00s, validation: 0.00s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nnanna.kama-notifications" at "2026-11-25T16:30:53.226123Z"
+[Licensing::Module] Licensing Background thread has ended after 0.03s
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW4
+-projectPath
+/Users/nnanna.kama/gamelab_006
+-logFile
+Logs/AssetImportWorkerHW4.log
+-srvPort
+62801
+-parentPid
+13928
+-analyticsCloudUserId
+5773878513985
+-analyticsLocalProjectId
+9a0b436d1bc4f4ec48681dc0eb0cd831
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+c7a7a3013874f628066b284d67b50410fd8f582d
+-cbmMachineId
+sISC2V/uNsazxlYTcqiH12UKMVs=
+-licensingIpc
+LicenseClient-nnanna.kama
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-metal
+-name AssetImport
+Successfully changed project path to: /Users/nnanna.kama/gamelab_006
+/Users/nnanna.kama/gamelab_006
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [8733414144]  Target information:
+
+Player connection [8733414144]  * "[IP] 192.168.1.138 [Port] 0 [Flags] 2 [Guid] 3967708520 [EditorId] 3967708520 [Version] 1048832 [Id] OSXEditor(0,nnanna.kama-9LVM) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8733414144] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8733414144] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 1c7dc8a84bfd4c8789b19eab23490bc3
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 6.93 ms, found 4 plugins.
+Preloading 2 native plugins for Editor in 3.71 ms.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/nnanna.kama/gamelab_006/Assets
+Forcing GfxDevice: Metal
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+ preferred device: Apple M4 Max (high power)
+Metal devices available: 1
+0: Apple M4 Max (high power)
+Using device Apple M4 Max (high power)
+Initializing Metal device caps: Apple M4 Max
+Mac GPU Family: 2
+Apple GPU Family: 9
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56312
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.7f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.000886 seconds.
+Native extension for OSXStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.314 seconds
+Domain Reload Profiling: 613ms
+	BeginReloadAssembly (82ms)
+	RebuildCommonClasses (3ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (173ms)
+		LoadAssemblies (82ms)
+		TypeCache.Refresh (126ms)
+			TypeCache.ScanAssembly (114ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (314ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (51ms)
+			ProcessInitializeOnLoadAttributes (45ms)
+			ProcessInitializeOnLoadMethodAttributes (154ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5773878513985-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for OSXStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-gamelab_006
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.001 seconds
+Domain Reload Profiling: 1756ms
+	BeginReloadAssembly (94ms)
+		DisableScriptedObjects (3ms)
+		CreateAndSetChildDomain (13ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (48ms)
+	LoadAllAssembliesAndSetupDomain (599ms)
+		LoadAssemblies (262ms)
+		TypeCache.Refresh (239ms)
+			TypeCache.ScanAssembly (221ms)
+		AnalyzeDomain (42ms)
+			BuildScriptInfoCaches (39ms)
+	FinalizeReload (1002ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (569ms)
+			ProcessInitializeOnLoadMethodAttributes (141ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
+Unloading 111 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9587 unused Assets / (28.7 MB). Loaded Objects now: 10539.
+Memory consumption went from 246.2 MB to 217.5 MB.
+Total: 19.064417 ms (FindLiveObjects: 0.603166 ms CreateObjectMapping: 0.298875 ms MarkObjects: 14.270250 ms  DeleteObjects: 3.805209 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:56.833297Z
+  Time since last request: 460326.2254304580274 seconds.
+  importAddress: GUID: 8d06d0f3581549d4fb32fda8991db882 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Interior Exterior/Int_Apt_03.mat - Importer: PreviewImporter
+Importing 'GUID: 8d06d0f3581549d4fb32fda8991db882 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Interior Exterior/Int_Apt_03.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8d06d0f3581549d4fb32fda8991db882' -> (Import Result ID: '8638171d47926c1146ef808b6cc518a5') in 0.450 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d14c3405764a54af0b6091e313d9cac0 DependenciesID=948d72ad04f061c6ae4050813208404d StaticDependenciesID=4beffa330537344974b93d8316640a6a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:57.296991Z
+  Time since last request: 0.000063834 seconds.
+  importAddress: GUID: e767d86cbf3099a478162f1692b1edf3 - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Legacy/Gold.mat - Importer: PreviewImporter
+Importing 'GUID: e767d86cbf3099a478162f1692b1edf3 - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Legacy/Gold.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e767d86cbf3099a478162f1692b1edf3' -> (Import Result ID: '2c376f5d3c411dae87ed0afdfd222563') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eafa0466ee82c43afca16d0f0809181b DependenciesID=02086a22c20a364e631ed7a3f8e7113c StaticDependenciesID=03dda8d8854d4dd7984bf5daf1b9ea2a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:57.359979Z
+  Time since last request: 0.000149916 seconds.
+  importAddress: GUID: 5af27c19293d0ff4cb00b35cc2189634 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Ebony Wood.mat - Importer: PreviewImporter
+Importing 'GUID: 5af27c19293d0ff4cb00b35cc2189634 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Ebony Wood.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5af27c19293d0ff4cb00b35cc2189634' -> (Import Result ID: '693dca8c96c6683c0f2b1e824914dfc5') in 0.179 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12f5394d56d8c262852d98673249e7db DependenciesID=fff91422eec4e2628b91b7083eecce8f StaticDependenciesID=684fc6c6dd1e15b3e3f9a85051cd4bcc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:57.548312Z
+  Time since last request: 0.000206666 seconds.
+  importAddress: GUID: 3adb56b3302734c8d8e5a18699302e85 - Path: Assets/Samples/AI Navigation/2.0.16/Build And Connect NavMesh Surfaces/Materials/floor.mat - Importer: PreviewImporter
+Importing 'GUID: 3adb56b3302734c8d8e5a18699302e85 - Path: Assets/Samples/AI Navigation/2.0.16/Build And Connect NavMesh Surfaces/Materials/floor.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3adb56b3302734c8d8e5a18699302e85' -> (Import Result ID: '7371eabddb1cc48ae9f31712d4143a08') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b6139d1d516724324b2cd42b532485e DependenciesID=54b0bf51268fcb3fc4ccaa42b616f2ae StaticDependenciesID=cefe1ddc348027b4a90db5bd9e293317 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:57.610414Z
+  Time since last request: 0.000273083 seconds.
+  importAddress: GUID: fe8413b8ec60cb04f81b8c9b23e233f6 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Lamp 02 Standing.mat - Importer: PreviewImporter
+Importing 'GUID: fe8413b8ec60cb04f81b8c9b23e233f6 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Lamp 02 Standing.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fe8413b8ec60cb04f81b8c9b23e233f6' -> (Import Result ID: '9cb66e294307a32418a4c15cef56c051') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=063957d9883e3885819bb5853cd2b49e DependenciesID=e9e7bea88cf5c2507598e6fb69441cd6 StaticDependenciesID=e22182bd120a4da189f6090f6b10ee36 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:57.626942Z
+  Time since last request: 0.000059083 seconds.
+  importAddress: GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: PreviewImporter
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: '0f933ceb4f00475f0edb87bfe6f90ebb') in 0.092 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=256c44f5a179da1a2e5576d017a3f3b7 DependenciesID=4fd47c69ea4149c348822af6421bb479 StaticDependenciesID=5d966b296043ce5727d4c426c36d789c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:57.729622Z
+  Time since last request: 0.000043208 seconds.
+  importAddress: GUID: f4c2705402c106042bb0cfaeab8f8d88 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Frosted.mat - Importer: PreviewImporter
+Importing 'GUID: f4c2705402c106042bb0cfaeab8f8d88 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Frosted.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f4c2705402c106042bb0cfaeab8f8d88' -> (Import Result ID: 'addbaaa22860585bc1ad92f3067e4fe5') in 0.164 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ba179ffabfe11b8af05c65e4ba036d6 DependenciesID=e9f59405fcf384114fd3ee9ab015341a StaticDependenciesID=b5cc4da581f64aba9637f803dcc672a9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:57.903567Z
+  Time since last request: 0.0000385 seconds.
+  importAddress: GUID: 0e43f5a20c0c0184da573df09c6c1d40 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Fabric_01_Blue.mat - Importer: PreviewImporter
+Importing 'GUID: 0e43f5a20c0c0184da573df09c6c1d40 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Fabric_01_Blue.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0e43f5a20c0c0184da573df09c6c1d40' -> (Import Result ID: '47c9845d664fd90b186c3eb309087983') in 0.196 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fbac2f17b2a58f28b38c8b40351bfb5 DependenciesID=468a2e5905c4495e7776c93632a0c92b StaticDependenciesID=5374cbc00aef5c2843a05d16b5bba3e8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.109817Z
+  Time since last request: 0.000831458 seconds.
+  importAddress: GUID: cd2528b4c58decf4fa93cbcfc4c870ee - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/GameConsole_01.mat - Importer: PreviewImporter
+Importing 'GUID: cd2528b4c58decf4fa93cbcfc4c870ee - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/GameConsole_01.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cd2528b4c58decf4fa93cbcfc4c870ee' -> (Import Result ID: 'd2733c1b20e6312ad74bd908996e116a') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3dc35f96d89bbad04c9ed47fc3f9d9de DependenciesID=cefa4bcf7dc279bb1245e36bc9654749 StaticDependenciesID=483a1b9f24852fd5df92c191a152ab0b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.124591Z
+  Time since last request: 0.000179791 seconds.
+  importAddress: GUID: cca629179fca3a14ab08d0f1cc0ecce3 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/DoorMat_01.mat - Importer: PreviewImporter
+Importing 'GUID: cca629179fca3a14ab08d0f1cc0ecce3 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/DoorMat_01.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cca629179fca3a14ab08d0f1cc0ecce3' -> (Import Result ID: '2a63b1eb878da080bdb3da1930be3b6b') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34591b95eeed7cd8997b1012be567654 DependenciesID=708b16df06f408c9d66b656a1f6beb77 StaticDependenciesID=6d0b79491fd1a7312f5e32b08c39eee6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.139343Z
+  Time since last request: 0.000270334 seconds.
+  importAddress: GUID: 8065c96d5d4286e4987cd02652878015 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Cabinets_02.mat - Importer: PreviewImporter
+Importing 'GUID: 8065c96d5d4286e4987cd02652878015 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Cabinets_02.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8065c96d5d4286e4987cd02652878015' -> (Import Result ID: '14b1d6a952d97af247024ff11ce1f0ad') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01971362e51c8eab16f1a1b8ec6431e4 DependenciesID=c8632f8e677c4c97af2cac18839ce4fa StaticDependenciesID=1150ebca82cf642cb263b2db1332e938 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.152748Z
+  Time since last request: 0.000490167 seconds.
+  importAddress: GUID: 100b25bc47f9d454882fe90599a30b8e - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Canvas_Nat_08.mat - Importer: PreviewImporter
+Importing 'GUID: 100b25bc47f9d454882fe90599a30b8e - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Canvas_Nat_08.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 100b25bc47f9d454882fe90599a30b8e' -> (Import Result ID: '633273c12e5422dbc11b4904e99a1126') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2be8bf4fccd34d67789fe224f30583bb DependenciesID=cdf203f7ed7bc6750531310dedeb361f StaticDependenciesID=df68b2d2ea62130b6cbcce32f7e1ae27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.167825Z
+  Time since last request: 0.000690208 seconds.
+  importAddress: GUID: 5d50a00e5f5834c97b05ad526a0db5e2 - Path: Assets/VFX/ImpactRing.mat - Importer: PreviewImporter
+Importing 'GUID: 5d50a00e5f5834c97b05ad526a0db5e2 - Path: Assets/VFX/ImpactRing.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5d50a00e5f5834c97b05ad526a0db5e2' -> (Import Result ID: '1812e58f664c30e1a0dce4434de67b9a') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07a4bcd640ff5e1e52bf1bd806841944 DependenciesID=c73c1814cc2c884da74bad9ae75daecc StaticDependenciesID=059a4322000aade38a4ddcd576d89cb8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.193723Z
+  Time since last request: 0.000344542 seconds.
+  importAddress: GUID: 70c663d62a3d11442934efad3b175b35 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Canvas_Painting_02.mat - Importer: PreviewImporter
+Importing 'GUID: 70c663d62a3d11442934efad3b175b35 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Canvas_Painting_02.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70c663d62a3d11442934efad3b175b35' -> (Import Result ID: '8ae5c43b51aed868497294fc8ef6096f') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3c234554154c45aa20197eab16c4eb1c DependenciesID=b902c422d7aacaba680057d4c124845b StaticDependenciesID=677c26eddca3e00b3900e6e46b3f7712 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.210479Z
+  Time since last request: 0.000810042 seconds.
+  importAddress: GUID: 64463c6a7652f604b8996718d7515215 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/DarkGlass.mat - Importer: PreviewImporter
+Importing 'GUID: 64463c6a7652f604b8996718d7515215 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/DarkGlass.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 64463c6a7652f604b8996718d7515215' -> (Import Result ID: 'd022dfe5956c720a30eb8470f7769e72') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e173bc904a9188a1fe44813cae18716 DependenciesID=d1dec281fa60907c867dbea7fe58a86d StaticDependenciesID=000fb9f994863b7b3419c9651f74e8b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.224301Z
+  Time since last request: 0.000362791 seconds.
+  importAddress: GUID: fafce5ad41639d14d9cfadc181485ec9 - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Fire/Fire_Alpha_02.mat - Importer: PreviewImporter
+Importing 'GUID: fafce5ad41639d14d9cfadc181485ec9 - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Fire/Fire_Alpha_02.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fafce5ad41639d14d9cfadc181485ec9' -> (Import Result ID: '432304d5d09fca56453e99e95c08bbcc') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=31e970bec296697ca60400e71a9cb878 DependenciesID=90a9cee43584ed4f05beed7d595ea1a1 StaticDependenciesID=0c107437be04727134bae931f32495b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.298646Z
+  Time since last request: 0.000366208 seconds.
+  importAddress: GUID: 5c4d526e95a945e46abbe1645a318634 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Canvas_Painting_01.mat - Importer: PreviewImporter
+Importing 'GUID: 5c4d526e95a945e46abbe1645a318634 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Misc/Canvas_Painting_01.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5c4d526e95a945e46abbe1645a318634' -> (Import Result ID: '29bd842b446c51eba53d33b7e2766071') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4642e36e7ad5158b2866558ffcb7dcb0 DependenciesID=5a6ca7bbd64c6b4acbb9423f76596e6a StaticDependenciesID=bc8364c0c331ff39f6b813e6791a5955 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.315872Z
+  Time since last request: 0.000837333 seconds.
+  importAddress: GUID: 82ab0cdd78fe56340a768888a061f55c - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Basic Assets/Ext_SS_01.mat - Importer: PreviewImporter
+Importing 'GUID: 82ab0cdd78fe56340a768888a061f55c - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Basic Assets/Ext_SS_01.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 82ab0cdd78fe56340a768888a061f55c' -> (Import Result ID: 'cc68f498bfc9c8a9ae2389e85c753976') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3dc3b46542b15f5c2493d283566f69af DependenciesID=88f8b41ed4dd72591f0f76503f51586f StaticDependenciesID=52851dccefcee90124113d402c20daea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.339029Z
+  Time since last request: 0.000109166 seconds.
+  importAddress: GUID: 0fdd751cd86106446afa0dc09e0eeb8e - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Fire/Fire_Add_02.mat - Importer: PreviewImporter
+Importing 'GUID: 0fdd751cd86106446afa0dc09e0eeb8e - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Fire/Fire_Add_02.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0fdd751cd86106446afa0dc09e0eeb8e' -> (Import Result ID: '7550d8e4980c72b88cb36f74381f8aae') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8244cd9d053e0843d7d909abca9dcb9a DependenciesID=0cf3006f2f88bbc662703c5b150e5e66 StaticDependenciesID=d98056ebee4ebde97be88c957085267d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.917971Z
+  Time since last request: 0.508221083 seconds.
+  importAddress: GUID: 4c3e122e15d5d984083bffaa2d094ff5 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Burlap_01.mat - Importer: PreviewImporter
+Importing 'GUID: 4c3e122e15d5d984083bffaa2d094ff5 - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Burlap_01.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4c3e122e15d5d984083bffaa2d094ff5' -> (Import Result ID: 'db321575b516f8ebaa355536e2f6623e') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3bf999b9b017904ecb4bfbfa414e06ef DependenciesID=e7b511f72f7ea0911b95ed3d5ad18044 StaticDependenciesID=8aea5f86c474c6d798c908152a5542b8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.959616Z
+  Time since last request: 0.023224916 seconds.
+  importAddress: GUID: 84a1ffeca40e4c6439b0a1f93b4d287c - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Brushed Metal_Gold.mat - Importer: PreviewImporter
+Importing 'GUID: 84a1ffeca40e4c6439b0a1f93b4d287c - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Brushed Metal_Gold.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 84a1ffeca40e4c6439b0a1f93b4d287c' -> (Import Result ID: 'c19a1580d72d8a3b22cb2437d755ca75') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0483ad92c287f595cb93403b3d627f8 DependenciesID=449e38458bb02b39870ab68c552ced38 StaticDependenciesID=809888b6cbceaf3d61014b199346a519 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:58.994327Z
+  Time since last request: 0.020159625 seconds.
+  importAddress: GUID: b9c5d6ba92c526a43991da07d41229bc - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Brushed Metal_Brass.mat - Importer: PreviewImporter
+Importing 'GUID: b9c5d6ba92c526a43991da07d41229bc - Path: Assets/Brick Project Studio/Apartment Kit/Common/Materials/Surface/Brushed Metal_Brass.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b9c5d6ba92c526a43991da07d41229bc' -> (Import Result ID: 'aaddaab9c2660a378cd27d4578c9f9ed') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5c1167c0a7a480ea580b2796a1700d0 DependenciesID=1ebe80b7bfa34fa5582abf61c1818e52 StaticDependenciesID=b4029c84cc82958b020caf252a214ce8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:59.019972Z
+  Time since last request: 0.011811292 seconds.
+  importAddress: GUID: 403f7691aae4323499829c9fc28c7c6e - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Legacy/Brushed Chrome.mat - Importer: PreviewImporter
+Importing 'GUID: 403f7691aae4323499829c9fc28c7c6e - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Legacy/Brushed Chrome.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 403f7691aae4323499829c9fc28c7c6e' -> (Import Result ID: '2728e7daf65fedc24a4b768fb0661946') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6ad88b9a3dd1bba6d61bf6b9496cd81f DependenciesID=bb46e0260e66b074ca53cfa07966d5c9 StaticDependenciesID=ad8008a577413fd0ba496c8d42db1312 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:59.052428Z
+  Time since last request: 0.0193725 seconds.
+  importAddress: GUID: 5c9ea827aaa4145c8900e81ca1395aae - Path: Assets/Samples/AI Navigation/2.0.16/Build And Connect NavMesh Surfaces/Materials/brightgreen.mat - Importer: PreviewImporter
+Importing 'GUID: 5c9ea827aaa4145c8900e81ca1395aae - Path: Assets/Samples/AI Navigation/2.0.16/Build And Connect NavMesh Surfaces/Materials/brightgreen.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5c9ea827aaa4145c8900e81ca1395aae' -> (Import Result ID: 'ac8a291d1c2d652c45dee6816dd7ffa6') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c8bf54b680e77c0f32a1f1c4cb564be DependenciesID=af1bfa9ede5fbf1777a27268b55689ac StaticDependenciesID=89739b7b80a682e34046ed018e9520db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:30:59.08591Z
+  Time since last request: 0.019999375 seconds.
+  importAddress: GUID: 3d1a06be464c4f34a858b507405a7bb5 - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Legacy/Brick 02.mat - Importer: PreviewImporter
+Importing 'GUID: 3d1a06be464c4f34a858b507405a7bb5 - Path: Assets/Brick Project Studio/_BPS Basic Assets/Common/Materials/Legacy/Brick 02.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3d1a06be464c4f34a858b507405a7bb5' -> (Import Result ID: 'cefdf09041a39f220e0c3fcdf2a6985d') in 3.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a341cd98d7d78c1e3a00898876560318 DependenciesID=56247518d5a8fec571cdcf60ed1a2c0b StaticDependenciesID=b54439d49352fd240a99037f5190ef21 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:42:28.362834Z
+  Time since last request: 686.20825329100001 seconds.
+  importAddress: GUID: f288ae1f4751b564a96ac7587541f7a2 - Path: Assets/Settings/PC_Renderer.asset - Importer: PreviewImporter
+Importing 'GUID: f288ae1f4751b564a96ac7587541f7a2 - Path: Assets/Settings/PC_Renderer.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f288ae1f4751b564a96ac7587541f7a2' -> (Import Result ID: 'bb464ca59b89070d921339b28155c2e7') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf1d972e72f56164a87928971a22787c DependenciesID=0e4c523830b4cbfb2bc4da4f73c7108b StaticDependenciesID=ea2d5624b4909efee48d208d857251ab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:42:32.23007Z
+  Time since last request: 3.857802917 seconds.
+  importAddress: GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset - Importer: PreviewImporter
+Importing 'GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4b83569d67af61e458304325a23e5dfd' -> (Import Result ID: 'cee7ed7163a47ef768b7da676d20f2fa') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6cb6ecbf79c032dd7d21c6e16909c597 DependenciesID=2095208a184a8c1ba492831d9fea5281 StaticDependenciesID=db39f235e69ee630919494523982038e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 111 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 111 unused Assets / (17.1 MB). Loaded Objects now: 10699.
+Memory consumption went from 247.4 MB to 230.4 MB.
+Total: 15.131792 ms (FindLiveObjects: 0.332334 ms CreateObjectMapping: 0.098125 ms MarkObjects: 13.034292 ms  DeleteObjects: 1.570167 ms)
+
+Prepare: number of updated asset objects reloaded= 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:43:03.154524Z
+  Time since last request: 30.915569916 seconds.
+  importAddress: GUID: 052faaac586de48259a63d0c4782560b - Path: Assets/InputSystem_Actions.inputactions - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 052faaac586de48259a63d0c4782560b - Path: Assets/InputSystem_Actions.inputactions - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 052faaac586de48259a63d0c4782560b' -> (Import Result ID: '7ee5ba17739b57fc4e197581c89367b2') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54f88d319e1ed7e160b7a8958b04cb26 DependenciesID=b98561c7f12095a53982c33a9e704a7d StaticDependenciesID=41e4a7591dd5b51bb7453aa597db4be2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:43:16.33357Z
+  Time since last request: 13.129297125 seconds.
+  importAddress: GUID: 7a893d14f4b1342f4984e51ba0a105a4 - Path: Assets/URPDefaultResources/DefaultRenderPipeline.asset - Importer: PreviewImporter
+Importing 'GUID: 7a893d14f4b1342f4984e51ba0a105a4 - Path: Assets/URPDefaultResources/DefaultRenderPipeline.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7a893d14f4b1342f4984e51ba0a105a4' -> (Import Result ID: '632205f1582a1bc5c2926d938e34b5f4') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c3ef450dec499d1c41502e09501a1aa DependenciesID=4d616d395bda6ca63a7facc58d0960f8 StaticDependenciesID=3cf6fb163afa781628d122b2f09f090e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:43:23.67172Z
+  Time since last request: 7.326565375 seconds.
+  importAddress: GUID: 30ddad4e1eba84572b6add21159ec332 - Path: Assets/URPDefaultResources/Default_Forward_Renderer.asset - Importer: PreviewImporter
+Importing 'GUID: 30ddad4e1eba84572b6add21159ec332 - Path: Assets/URPDefaultResources/Default_Forward_Renderer.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 30ddad4e1eba84572b6add21159ec332' -> (Import Result ID: '85b62672c1f9485ce7224e8b28110aae') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30fd7c722c7a24bde507a257776128cc DependenciesID=947e730b32f116d88280c53dd74006fb StaticDependenciesID=6b87f67e1b2294adb2a5a7db9b9e689a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 111 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 112 unused Assets / (17.1 MB). Loaded Objects now: 10699.
+Memory consumption went from 249.8 MB to 232.7 MB.
+Total: 14.875500 ms (FindLiveObjects: 0.336000 ms CreateObjectMapping: 0.116459 ms MarkObjects: 12.886208 ms  DeleteObjects: 1.451542 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:48:29.820228Z
+  Time since last request: 306.138115583 seconds.
+  importAddress: GUID: bb756ed80040a42918771014cb76a0bd - Path: Assets/Scenes/SampleScene/ReflectionProbe-0.exr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bb756ed80040a42918771014cb76a0bd - Path: Assets/Scenes/SampleScene/ReflectionProbe-0.exr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bb756ed80040a42918771014cb76a0bd' -> (Import Result ID: 'af0cfcb064fb8b12171b2389823915b8') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=852e733d5587784ce7650a73061d3a94 DependenciesID=a071920044cf4531fefd4f35c5e4a470 StaticDependenciesID=568c0b0668075c184b27b62ad9af0fc2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:48:47.754542Z
+  Time since last request: 17.906795917 seconds.
+  importAddress: GUID: 10fc4df2da32a41aaa32d77bc913491c - Path: Assets/Settings/SampleSceneProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 10fc4df2da32a41aaa32d77bc913491c - Path: Assets/Settings/SampleSceneProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 10fc4df2da32a41aaa32d77bc913491c' -> (Import Result ID: '2449632e33047f2e4f132f57bc0b4628') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c2422e069a5b51696eb06780793abfa8 DependenciesID=d81e0933b95e1718cd279de6b84705e4 StaticDependenciesID=3e1a4f77b9fabfd9ea9e9f9c09847e88 
+Number of updated asset objects reloaded before import = 6
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:48:47.767102Z
+  Time since last request: 0.000092166 seconds.
+  importAddress: GUID: 30ddad4e1eba84572b6add21159ec332 - Path: Assets/URPDefaultResources/Default_Forward_Renderer.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 30ddad4e1eba84572b6add21159ec332 - Path: Assets/URPDefaultResources/Default_Forward_Renderer.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 30ddad4e1eba84572b6add21159ec332' -> (Import Result ID: '04f95c431713aba260d49409bb82be31') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7af77063c3c2463b5cb2db6e4fae10c3 DependenciesID=77cd30b486b862227d0efef496d2b274 StaticDependenciesID=436036ca45f9fd1a229bd5cb300b8381 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:49:14.836335Z
+  Time since last request: 27.048359125 seconds.
+  importAddress: GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'c920be1ea2c6f01d7e249bf4bc055f84') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b8d2b5dc2c4a2fa13cffd03f2021145 DependenciesID=82d93450bc810fd79a78b5d868a5dd50 StaticDependenciesID=cef983d29dda9f0ddfc0ecc5749ef132 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:50:01.501199Z
+  Time since last request: 46.653072875 seconds.
+  importAddress: GUID: 369ccfb2285dc43e5bb9fcdb840b6766 - Path: Assets/Scenes/SampleScene/Lightmap-2_comp_light.exr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 369ccfb2285dc43e5bb9fcdb840b6766 - Path: Assets/Scenes/SampleScene/Lightmap-2_comp_light.exr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 369ccfb2285dc43e5bb9fcdb840b6766' -> (Import Result ID: 'caf56c676aa6f1effa65c8f3caab929d') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f51dccce80f426aaeac72c976f57b4c7 DependenciesID=725f0a90b7890a6ebd831a05637c7d06 StaticDependenciesID=57c27e8d68275bacedbca942927953e6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:50:01.519391Z
+  Time since last request: 0.00021525 seconds.
+  importAddress: GUID: 237bd1dac36364788b4c68f8e7c4abcf - Path: Assets/Scenes/SampleScene/Lightmap-1_comp_light.exr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 237bd1dac36364788b4c68f8e7c4abcf - Path: Assets/Scenes/SampleScene/Lightmap-1_comp_light.exr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 237bd1dac36364788b4c68f8e7c4abcf' -> (Import Result ID: '04908aa9fd2d25fea22bf82ae06b2b91') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb1eddbef2206d48adcb496a6639d579 DependenciesID=7abf63de5fbbfac5634bbbb76ab1db89 StaticDependenciesID=8c168b710bffa7e71ffde5e0b072d3da 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-25T16:50:01.531555Z
+  Time since last request: 0.000244167 seconds.
+  importAddress: GUID: 274c4419deda644abbc8148d3c99ee63 - Path: Assets/Scenes/SampleScene/Lightmap-1_comp_dir.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 274c4419deda644abbc8148d3c99ee63 - Path: Assets/Scenes/SampleScene/Lightmap-1_comp_dir.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 274c4419deda644abbc8148d3c99ee63' -> (Import Result ID: 'd20e9d896dcb427c1a068f5f6fd75f42') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=288fca4736ba994eb1c55214de6a67c2 DependenciesID=f557e1296d276eec48849df0374ff681 StaticDependenciesID=2605d922793eb400f430a64dd67f578c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+Thread 0x17a77b000 may have been prematurely finalized
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

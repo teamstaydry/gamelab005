@@ -1,0 +1,56 @@
+
+Server arguments:
+  --memory-size 1073741824
+  --shared-postfix 1c7dc8a84bfd4c8789b19eab23490bc3
+  --working-directory Library/DataStore
+  --silent-console
+  --shutdown-grace 0
+  --client-process-check 0
+  --uds-log-file /Users/nnanna.kama/gamelab_006/Logs/UDS-Service.log
+  --debug-log 2
+  -name Unity.DataStore
+
+Initialising UDS system complete:
+  - System type: Service
+  - Resource namespace: 1c7dc8a84bfd4c8789b19eab23490bc3
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+Starting Unity Data Store Application
+[Error] Failed to remove data for hash 7df4a304d8bb8e75f75ddef30778a26d. Failure received from service
+ #2 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #3 uds_process_command(uds_system_t*, uds_command_t*)
+ #4 uds::ServiceCommandListener::ProcessNextCommand()
+ #5 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #6 uds::Service::ExecuteServiceLoop()
+ #7 main
+ #8 start
+
+[Error] Failed to remove data for hash 134fa5845d80f5b439e58456728fc09d. Failure received from service
+ #2 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #3 uds_process_command(uds_system_t*, uds_command_t*)
+ #4 uds::ServiceCommandListener::ProcessNextCommand()
+ #5 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #6 uds::Service::ExecuteServiceLoop()
+ #7 main
+ #8 start
+
+[Error] Failed to remove data for hash 6d0030e9d105073ec4274ff916ebe62a. Failure received from service
+ #2 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #3 uds_process_command(uds_system_t*, uds_command_t*)
+ #4 uds::ServiceCommandListener::ProcessNextCommand()
+ #5 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #6 uds::Service::ExecuteServiceLoop()
+ #7 main
+ #8 start
+
+[Error] Failed to remove data for hash 963b70ccedc0e7f5b18b5e6c6c8fa438. Failure received from service
+ #2 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #3 uds_process_command(uds_system_t*, uds_command_t*)
+ #4 uds::ServiceCommandListener::ProcessNextCommand()
+ #5 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #6 uds::Service::ExecuteServiceLoop()
+ #7 main
+ #8 start
+
